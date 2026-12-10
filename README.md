@@ -1,50 +1,62 @@
 ### Hi, I'm Kevin 👋
 
-I'm a **Senior Software Engineer** with around **8 years of experience** building scalable, high-performance web applications. Specializing in PHP, Laravel, and the TALL Stack (TailwindCSS, Alpine.js, Laravel, and Livewire).
+**Software engineer & product designer.** I take products from the first screen to production: the
+product and UX decisions, the design system, and the code that makes it hold up on a real phone or
+browser.
 
-💼 Throughout my career, I've contributed to a variety of web applications and ERP systems, sharpening my skills across both backend and frontend technologies. I'm passionate about clean code, solid architecture, and delivering real-world solutions that make a difference.
-
----
-
-### 🛠️ Tech Stack
-
-**Languages:**  
-PHP, JavaScript, TypeScript, Python
-
-**Frameworks & Libraries:**  
-Laravel, Livewire, AlpineJS, TailwindCSS, Next.js, Vue.js/Nuxt (currently learning), React.js, Node.js
-
-**Databases & ORMs:**  
-MySQL, MongoDB, Redis, Eloquent, Prisma
-
-**Tools & DevOps:**  
-Docker, AWS, Hostinger, RabbitMQ, NPM, Composer, Microservices
+I spent around 8 years building web applications and ERP systems with PHP, Laravel and the TALL
+stack. Today I focus on product, UX and frontend: React, React Native and Firebase. I work with AI
+coding tools to move faster on implementation; the product, the UX and the technical calls are mine,
+and so is the responsibility for what ships.
 
 ---
 
-### 📬 Let's Connect
+### 🚀 What I'm building
 
-📧 kevinsoulh@outlook.com 
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <h3>💊 Remeds</h3>
+      <p><b>Medication alarms for families.</b> It rings like a real alarm, even on silent, and if nobody
+      answers it moves on to the next person in the care circle. An AI Reader turns a prescription photo
+      into a medication list that you review before anything is saved.</p>
+      <p><sub>React Native · Expo · TypeScript · Firebase · 15 languages</sub></p>
+      <p><a href="https://remeds.web.app"><b>remeds.web.app</b></a>, with a demo you can try in the browser</p>
+    </td>
+    <td valign="top" width="50%">
+      <h3>🧠 MemSpark</h3>
+      <p><b>A study app built on spaced repetition.</b> A rich card editor, focused study sessions, decks
+      in folders, a community marketplace and achievements.</p>
+      <p><sub>React 19 · TypeScript · Tailwind 4 · TipTap · Firebase</sub></p>
+      <p>I own the product, UX and technical decisions, and build the interface.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-<!-- <div align="center">
-  <a href="https://github.com/kevinsoulh">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=kevinsoulh&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kevinsoulh&layout=compact&langs_count=7&theme=github_dark"/>
-</div> -->
-  
-<!-- <div style="display: inline_block"><br>
-  <img align="center" alt="Kevin-Php" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-plain.svg">
-  <img align="center" alt="Kevin-Laravel" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain.svg">
-  <img align="center" alt="Kevin-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Kevin-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Kevin-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</div> -->
-  
-  ##
- 
-<div>
-  <a href = "mailto:kevinsoulh@outlook.com"><img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/kevin-souza-9b684a1ba" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-</div>
+### 🛠️ What I work with
+
+**Product & UX:** flows, states and microcopy · design systems and tokens · light and dark themes ·
+accessibility · privacy by design
+
+**Frontend:** React, React Native (Expo), TypeScript, Next.js, Vite, Tailwind CSS, TipTap
+
+**Backend & data:** Firebase (Auth, Firestore, Cloud Functions), Node.js, PHP, Laravel, Livewire,
+MySQL, MongoDB, Redis
+
+**Quality & delivery:** Vitest, Playwright, security rules tests, GitHub Actions, Docker, AWS
+
+---
+
+<p align="center">
+  <picture>
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/kevinsoulh/kevinsoulh/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+### 📬 Let's connect
+
+<a href="mailto:kevinsoulh@outlook.com"><img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/kevin-souza-9b684a1ba"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://remeds.web.app"><img src="https://img.shields.io/badge/Remeds-4F46E5?style=for-the-badge&logoColor=white" alt="Remeds" /></a>
