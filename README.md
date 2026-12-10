@@ -4,7 +4,7 @@
 product and UX decisions, the design system, and the code that makes it hold up on a real phone or
 browser.
 
-I spent around 8 years building web applications and ERP systems with PHP, Laravel and the TALL
+I spent around 10 years building web applications and ERP systems with PHP, Laravel and the TALL
 stack. Today I focus on product, UX and frontend: React, React Native and Firebase. I work with AI
 coding tools to move faster on implementation; the product, the UX and the technical calls are mine,
 and so is the responsibility for what ships.
