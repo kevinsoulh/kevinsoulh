@@ -1,6 +1,6 @@
 ### Hi, I'm Kevin 👋
 
-**Software engineer & product designer.** I take products from the first screen to production: the
+**Software & product engineer.** I take products from the first screen to production: the
 product and UX decisions, the design system, and the code that makes it hold up on a real phone or
 browser.
 
