@@ -51,7 +51,9 @@ MySQL, MongoDB, Redis
 
 <p align="center">
   <picture>
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/kevinsoulh/kevinsoulh/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kevinsoulh/kevinsoulh/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kevinsoulh/kevinsoulh/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/kevinsoulh/kevinsoulh/output/github-snake.svg" />
   </picture>
 </p>
 
