@@ -4,8 +4,10 @@
 product and UX decisions, the design system, and the code that makes it hold up on a real phone or
 browser.
 
-I spent around 10 years building web applications and ERP systems with PHP, Laravel and the TALL
-stack. Today I focus on product, UX and frontend: React, React Native and Firebase. I work with AI
+🌐 **Portfolio: [kevinsouza.web.app](https://kevinsouza.web.app)**
+
+I've spent around 10 years building full-stack web applications and ERP systems, with Laravel and
+Node.js underneath and React on top. Today I build my own products end to end: React, React Native and Firebase. I work with AI
 coding tools to move faster on implementation; the product, the UX and the technical calls are mine,
 and so is the responsibility for what ships.
 
@@ -28,7 +30,8 @@ and so is the responsibility for what ships.
       <p><b>A study app built on spaced repetition.</b> A rich card editor, focused study sessions, decks
       in folders, a community marketplace and achievements.</p>
       <p><sub>React 19 · TypeScript · Tailwind 4 · TipTap · Firebase</sub></p>
-      <p>I own the product, UX and technical decisions, and build the interface.</p>
+      <p><a href="https://memsparkapp.web.app"><b>memsparkapp.web.app</b></a>, with a demo you can try in the browser</p>
+      <p>Built end to end: product, UX, design and all of the code.</p>
     </td>
   </tr>
 </table>
@@ -61,4 +64,6 @@ MySQL, MongoDB, Redis
 
 <a href="mailto:kevinsoulh@outlook.com"><img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/kevin-souza-9b684a1ba"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://kevinsouza.web.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logoColor=white" alt="Portfolio" /></a>
 <a href="https://remeds.web.app"><img src="https://img.shields.io/badge/Remeds-4F46E5?style=for-the-badge&logoColor=white" alt="Remeds" /></a>
+<a href="https://memsparkapp.web.app"><img src="https://img.shields.io/badge/MemSpark-7C3AED?style=for-the-badge&logoColor=white" alt="MemSpark" /></a>
