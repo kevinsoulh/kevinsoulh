@@ -48,6 +48,9 @@ accessibility · privacy by design
 **Backend & data:** Firebase (Auth, Firestore, Cloud Functions), Node.js, PHP, Laravel, Livewire,
 MySQL, MongoDB, Redis
 
+**AI:** Claude Code, agentic workflows and multi-agent orchestration, LLM APIs, RAG, fine-tuning,
+embeddings and vector search, MCP
+
 **Quality & delivery:** Vitest, Playwright, security rules tests, GitHub Actions, Docker, AWS
 
 ---
