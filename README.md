@@ -23,7 +23,7 @@ and so is the responsibility for what ships.
       answers it moves on to the next person in the care circle. An AI Reader turns a prescription photo
       into a medication list that you review before anything is saved.</p>
       <p><sub>React Native · Expo · TypeScript · Firebase · 15 languages</sub></p>
-      <p><a href="https://remeds.web.app"><b>remeds.web.app</b></a>, with a demo you can try in the browser</p>
+      <p><a href="https://remeds.net"><b>remeds.net</b></a>, with a demo you can try in the browser</p>
     </td>
     <td valign="top" width="50%">
       <h3>🧠 MemSpark</h3>
@@ -68,5 +68,5 @@ embeddings and vector search, MCP
 <a href="mailto:kevinsoulh@outlook.com"><img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/kevin-souza-9b684a1ba"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://kevinsouza.web.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logoColor=white" alt="Portfolio" /></a>
-<a href="https://remeds.web.app"><img src="https://img.shields.io/badge/Remeds-4F46E5?style=for-the-badge&logoColor=white" alt="Remeds" /></a>
+<a href="https://remeds.net"><img src="https://img.shields.io/badge/Remeds-4F46E5?style=for-the-badge&logoColor=white" alt="Remeds" /></a>
 <a href="https://memsparkapp.web.app"><img src="https://img.shields.io/badge/MemSpark-7C3AED?style=for-the-badge&logoColor=white" alt="MemSpark" /></a>
